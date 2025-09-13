@@ -1,0 +1,14 @@
+@import "~bootstrap/scss/bootstrap";
+@import "../css/style1.css";
+@import "../css/style2.css";
+
+
+$warna-background : #ffb027;
+$warna-text : black;
+
+h1 {
+    background-color: #ffb027;
+    color: $warna-text;
+    padding: 10px;
+    text-align: center;
+}
